@@ -1,3 +1,5 @@
+This project is almost entirely ai generated 🤖. this is just for testing and should by no means be treated as secure.
+
 # lumiCloud Devtools
 
 Small terminal tools for lumiCloud development.
