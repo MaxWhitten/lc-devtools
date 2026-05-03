@@ -1,0 +1,4 @@
+node_modules/
+.certs/
+*.log
+npm-debug.log*
