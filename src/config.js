@@ -35,6 +35,11 @@ export function getDevtoolsConfig() {
 		appName: getStringEnv('LC_DEVTOOLS_APP_NAME', 'Devtools'),
 		lumicloudRoot: root,
 		authServiceID: getStringEnv('LC_DEVTOOLS_AUTH_SERVICE_ID', 'auth'),
+		authBackRoot: getStringEnv(
+			'LC_DEVTOOLS_AUTH_BACK_ROOT',
+			resolve(root, 'auth-back')
+		),
+		authEnvFile: getStringEnv('LC_DEVTOOLS_AUTH_ENV_FILE', ''),
 		nexusBackRoot: getStringEnv('LC_DEVTOOLS_NEXUS_BACK_ROOT', resolve(root, 'nexus-back')),
 		logLevel: getStringEnv('DEVTOOLS_LOG_LEVEL', 'medium'),
 		nexus: {

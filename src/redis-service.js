@@ -3,7 +3,7 @@ import { createRequire } from 'node:module'
 const authBackRequire = createRequire(new URL('../../auth-back/package.json', import.meta.url))
 const { createClient } = authBackRequire('redis')
 
-const CREATE_SESSION_PATTERN = 'create:session:*'
+const CREATE_SESSION_PATTERN = 'registration:session:*'
 const DEFAULT_REDIS_URL = 'redis://127.0.0.1:6379'
 
 async function scanKeys(client, pattern) {
